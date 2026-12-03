@@ -3,7 +3,7 @@ module github.com/rigerc/smol
 go 1.26.10
 
 require (
-	charm.land/bubbletea/v2 v2.1.0
+	charm.land/bubbletea/v2 v2.1.1
 	github.com/charmbracelet/colorprofile v0.4.3
 	github.com/charmbracelet/x/ansi v0.11.9
 	github.com/muesli/cancelreader v0.2.2
